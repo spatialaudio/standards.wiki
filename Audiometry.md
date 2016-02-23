@@ -14,6 +14,21 @@ Teil 1: Reinton-Audiometer
 [~~2002~~](https://www.beuth.de/de/norm/din-en-60645-1/55721207)
 [2015](https://www.beuth.de/de/norm/din-en-60645-1/237774964)
 
+Part 2: Equipment for speech audiometry
+[1993](https://webstore.iec.ch/publication/2772)
+
+Partie 2: Appareils pour l'audiométrie vocale
+
+Teil 2: Geräte für die Sprachaudiometrie
+[1997](http://www.beuth.de/de/norm/din-en-60645-2/2956310)
+[draft 2010](https://www.beuth.de/de/norm-entwurf/din-iec-60645-2/128761137)
+
+Part 3: Test signals of short duration [2007](https://webstore.iec.ch/publication/2773)
+
+Partie 3: Signaux d’essai de courte durée
+
+Teil 3: Kurzzeit-Hörprüfsignale [2008](http://www.beuth.de/de/norm/din-en-60645-3/103754988)
+
 ### IEC 60318
 
 Electroacoustics - Simulators of human head and ear
