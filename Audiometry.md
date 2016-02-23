@@ -1,3 +1,19 @@
+### IEC 60645
+
+Electroacoustics - Audiometric equipment
+
+Électroacoustique - Appareils audiométriques
+
+Akustik - Audiometer (DIN EN 60645)
+
+Part 1: Equipment for pure-tone audiometry [2012](https://webstore.iec.ch/publication/2771)
+
+Partie 1: Appareils pour l’audiométrie tonale
+
+Teil 1: Reinton-Audiometer
+[~~2002~~](https://www.beuth.de/de/norm/din-en-60645-1/55721207)
+[2015](https://www.beuth.de/de/norm/din-en-60645-1/237774964)
+
 ### IEC 60318
 
 Electroacoustics - Simulators of human head and ear
